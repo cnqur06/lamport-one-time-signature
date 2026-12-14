@@ -57,7 +57,6 @@ def verify(message, signature, Y):
 
 
 if __name__ == "__main__":
-    cnt = 0
     X, Y = generate_keys(256)
     S = sign(X, "hello")
     print(verify("hello", S, Y))
