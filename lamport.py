@@ -23,7 +23,7 @@ def H(message, n):
 def G(x):
     return hashlib.sha256(x).hexdigest()
 
-def generate_keys(n, cnt):
+def generate_keys(n):
     X = [None] * n
     with open('priv_X.txt', mode = 'a' ) as f:
         print("BEGIN PRIVATE KEY\n", file = f)
