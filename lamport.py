@@ -25,8 +25,6 @@ def G(x):
 
 def generate_keys(n):
     X = [None] * n
-    with open('priv_X.txt', mode = 'a' ) as f:
-        print("BEGIN PRIVATE KEY\n", file = f)
     for i in range(n):
         X[i] = [secrets.token_bytes(128) for _ in range(2)]
     Y = [None] * n
