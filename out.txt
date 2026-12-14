@@ -1,0 +1,31 @@
+=== Test Case 1 ===
+  1. Original message verified: True (expected True)
+  2. Altered message rejected:  True (verify returned False, expected False)
+  3. Bad signature rejected:    True (verify returned False, expected False)
+Test Case 1: PASS
+
+=== Test Case 2 ===
+  1. Original message verified: True (expected True)
+  2. Altered message rejected:  True (verify returned False, expected False)
+  3. Bad signature rejected:    True (verify returned False, expected False)
+Test Case 2: PASS
+
+=== Test Case 3 ===
+  1. Original message verified: True (expected True)
+  2. Altered message rejected:  True (verify returned False, expected False)
+  3. Bad signature rejected:    True (verify returned False, expected False)
+Test Case 3: PASS
+
+=== Test Case 4 ===
+  1. Original message verified: True (expected True)
+  2. Altered message rejected:  True (verify returned False, expected False)
+  3. Bad signature rejected:    True (verify returned False, expected False)
+Test Case 4: PASS
+
+=== Test Case 5 ===
+  1. Original message verified: True (expected True)
+  2. Altered message rejected:  True (verify returned False, expected False)
+  3. Bad signature rejected:    True (verify returned False, expected False)
+Test Case 5: PASS
+
+All 5 test cases passed!

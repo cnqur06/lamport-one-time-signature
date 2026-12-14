@@ -23,8 +23,10 @@ def H(message, n):
 def G(x):
     return hashlib.sha256(x).hexdigest()
 
-def generate_keys(n):
+def generate_keys(n, cnt):
     X = [None] * n
+    with open('priv_X.txt', mode = 'a' ) as f:
+        print("BEGIN PRIVATE KEY\n", file = f)
     for i in range(n):
         X[i] = [secrets.token_bytes(128) for _ in range(2)]
     Y = [None] * n
@@ -57,7 +59,9 @@ def verify(message, signature, Y):
 
 
 if __name__ == "__main__":
-    X, Y = generate_keys(256)
+    cnt = 0
+    X, Y = generate_keys(256, cnt)
+    print(f"type of key X is {type(X)}")
     S = sign(X, "hello")
     print(verify("hello", S, Y))
     print(verify("hellp", S, Y))
