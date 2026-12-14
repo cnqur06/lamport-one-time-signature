@@ -4,7 +4,7 @@ from lamport import generate_keys, sign, verify
 
 def run_testcase(case_num, original_msg, altered_msg, tamper_index=0):
     print(f"=== Test Case {case_num} ===")
-    X, Y = generate_keys(256, case_num)
+    X, Y = generate_keys(256)
     S = sign(X, original_msg)
 
 
